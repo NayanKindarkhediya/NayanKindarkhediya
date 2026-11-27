@@ -8,7 +8,7 @@
 I build modern, responsive and user-friendly websites.
 
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/NayanKindarkhediya)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-00D99A?style=for-the-badge&logo=vercel&logoColor=black)](https://github.com/NayanKindarkhediya?tab=repositories)
+[![Portfolio](https://nayann-portfolio.netlify.app/)]
 
 </div>
 
